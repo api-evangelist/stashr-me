@@ -1,4 +1,4 @@
-# stashr-me
+# Stashr
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-stashr-me is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://stashr.me/
+Stashr is a bookmark manager that captures saves from social platforms like X, Reddit, TikTok, Instagram, Facebook, GitHub, LinkedIn, and Hacker News. It stores full content, AI‑tags each save for semantic search, and offers a searchable library accessible via web, browser extension, CLI, and API. The service provides free and paid plans, with features such as auto‑capture, cross‑platform syncing, and privacy controls.
+
+**Areas:** Bookmark Manager · AI · Social Media · Browser Extension · API
+
+## Stashr on APIs.io
+
+Everything profiled for Stashr is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stashr-me/](https://apis.io/providers/stashr-me/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Stashr Account API](https://apis.io/apis/stashr-me/stashr-me-account-api/) — The authenticated account
+- [Stashr Bookmarks API](https://apis.io/apis/stashr-me/stashr-me-bookmarks-api/) — Save, read, update, archive, and restore bookmarks
+- [Stashr Collections API](https://apis.io/apis/stashr-me/stashr-me-collections-api/) — Saved filter rules
+- [Stashr Meta API](https://apis.io/apis/stashr-me/stashr-me-meta-api/) — Unauthenticated API description
+- [Stashr Search API](https://apis.io/apis/stashr-me/stashr-me-search-api/) — Hybrid semantic + keyword search
+- [Stashr Stats API](https://apis.io/apis/stashr-me/stashr-me-stats-api/) — Library-wide counts
+- [Stashr Tags API](https://apis.io/apis/stashr-me/stashr-me-tags-api/) — Tag catalog
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Stashr Agentic Access](https://apis.io/agentic-access/stashr-me/stashr-me-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [Account](https://apis.io/schemas/stashr-me/stashr-me-account/)
+- [Bookmark](https://apis.io/schemas/stashr-me/stashr-me-bookmark/)
+- [BookmarkFilters](https://apis.io/schemas/stashr-me/stashr-me-bookmark-filters/)
+- [BookmarkPage](https://apis.io/schemas/stashr-me/stashr-me-bookmark-page/)
+- [BookmarkStats](https://apis.io/schemas/stashr-me/stashr-me-bookmark-stats/)
+- [BookmarkSummaryPage](https://apis.io/schemas/stashr-me/stashr-me-bookmark-summary-page/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Stashr Me Context](https://apis.io/jsonld/stashr-me/stashr-me-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Stashr API Rules](https://apis.io/rules/stashr-me/stashr-me-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Stashr Authentication](https://apis.io/security/stashr-me/stashr-me-authentication/)
+- [Stashr Domain Security](https://apis.io/security/stashr-me/stashr-me-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Stashr Plans Pricing](https://apis.io/plans/stashr-me/stashr-me-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://stashr.me/)
+- [Documentation](https://stashr.me/docs)
+- [Getting started](https://stashr.me/docs/quickstart)
+- [API reference](https://stashr.me/docs/api)
+- [Pricing](https://stashr.me/pricing)
+- [Sign up](https://stashr.me/signup)
+- [Blog](https://stashr.me/blog)
+- [Terms of service](https://stashr.me/terms)
+- [Privacy policy](https://stashr.me/privacy)
+- [GitHub](https://github.com/DeckardGer)
+
+## API Evangelist rating
+
+**Kin Score 65.8** — strong · rubric 0.27.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 62.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 28.9 |
+| Developer ergonomics | 73.1 |
+| Access clarity | 73.2 |
+
+**Agent readiness 62.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stashr-me/](https://apis.io/providers/stashr-me/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Stashr: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stashr-me/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
